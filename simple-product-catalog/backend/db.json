@@ -1,0 +1,68 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "department": "Engineering",
+      "salary": 60000,
+      "joiningDate": "2020-01-15",
+      "email": "john.doe@example.com"
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "department": "Finance",
+      "salary": 70000,
+      "joiningDate": "2021-06-20",
+      "email": "jane.smith@example.com"
+    },
+    {
+      "id": 3,
+      "name": "Mike Johnson",
+      "department": "HR",
+      "salary": 50000,
+      "joiningDate": "2019-11-10",
+      "email": "mike.johnson@example.com"
+    },
+    {
+      "id": 4,
+      "name": "Emma Brown",
+      "department": "Engineering",
+      "salary": 65000,
+      "joiningDate": "2022-03-05",
+      "email": "emma.brown@example.com"
+    },
+    {
+      "id": 5,
+      "name": "Alex Green",
+      "department": "Sales",
+      "salary": 55000,
+      "joiningDate": "2020-09-15",
+      "email": "alex.green@example.com"
+    },
+    {
+      "id": 6,
+      "name": "Sophia White",
+      "department": "Marketing",
+      "salary": 60000,
+      "joiningDate": "2021-02-10",
+      "email": "sophia.white@example.com"
+    },
+    {
+      "id": 7,
+      "name": "Dhiraj",
+      "department": "mechanical",
+      "salary": 1999,
+      "joiningDate": "2025-10-30",
+      "email": "dhiraj@gmail.com"
+    },
+    {
+      "id": 8,
+      "name": "Viraj",
+      "department": "mech",
+      "salary": 17987,
+      "joiningDate": "2025-11-20",
+      "email": "mech@gmail.com"
+    }
+  ]
+}
